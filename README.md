@@ -14,7 +14,7 @@ Contribuyo a este toolkit open source de hardening de seguridad para GCP, escrit
 - Aporte al módulo `gcp-org-policies` → https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit/pull/87
 - Trabajando en un blueprint basado en el **CIS Google Cloud Platform Foundation Benchmark v3.0.0**, empezando por los controles de IAM.
 
-### 🧪 Laboratorio personal
+###  Laboratorio personal
 
 Armé un entorno propio con un dominio y Google Cloud Identity para practicar sin depender de terceros:
 - Administración de identidades y políticas de organización en GCP
