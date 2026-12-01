@@ -1,35 +1,34 @@
-## Hola, soy Lucas Clara 👋
+## Hi, I'm Lucas Clara 👋
 
-Estudiante de **Ingeniería en Informática** en la **Universidad Nacional de La Matanza (UNLaM)**.
-Me interesa la **ciberseguridad**, en especial la seguridad en la nube y el hardening de infraestructura.
-Estoy buscando mi **primer empleo como Analista / Ingeniero de Ciberseguridad Junior**.
+**Computer Engineering** student at **Universidad Nacional de La Matanza (UNLaM)**, Argentina.
+I'm interested in **cybersecurity**, especially cloud security and infrastructure hardening.
+I'm looking for my **first role as a Junior Cybersecurity Analyst / Engineer**.
 
 ---
 
-### 🔐 En qué estoy trabajando
+### 🔐 What I'm working on
 
 **[GCP Hardening Toolkit](https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit)** (Google Cloud Platform)
 
-Contribuyo a este toolkit open source de hardening de seguridad para GCP, escrito en Terraform.
-- Aporte al módulo `gcp-org-policies` → https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit/pull/87
-- Trabajando en un blueprint basado en el **CIS Google Cloud Platform Foundation Benchmark v3.0.0**, empezando por los controles de IAM.
+I contribute to this open source security hardening toolkit for GCP, written in Terraform.
+- Contribution to the `gcp-org-policies` module → [#87](https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit/pull/87)
+- Working on a blueprint based on the **CIS Google Cloud Platform Foundation Benchmark v3.0.0**, starting with the IAM controls.
 
-###  Laboratorio personal
+### 🧪 Personal lab
 
-Armé un entorno propio con un dominio y Google Cloud Identity para practicar sin depender de terceros:
-- Administración de identidades y políticas de organización en GCP
-- Infraestructura como código con Terraform, probando y documentando cada paso
-- Análisis de controles de seguridad del CIS Benchmark
+I built my own environment with a custom domain and Google Cloud Identity to practice independently:
+- Identity and organization policy management in GCP
+- Infrastructure as Code with Terraform, testing and documenting every step
+- Analysis of CIS Benchmark security controls
 
-### 🛠️ Tecnologías
+### 🛠️ Tech stack
 
-**Uso:** Linux · Git · SQL · Python · C
+**Using:** Linux · Git · SQL · Python · C
 
-**Aprendiendo:** Terraform · Google Cloud Platform (IAM, Organization Policies, Networking) · CIS Benchmarks
+**Learning:** Terraform · Google Cloud Platform (IAM, Organization Policies, Networking) · CIS Benchmarks
 
-### 📫 Contacto
+### 📫 Contact
 
 - LinkedIn: [linkedin.com/in/lucas-nicolas-clara](https://www.linkedin.com/in/lucas-nicolas-clara)
 - Email: luquitasclara@gmail.com
-- Tryhackme: https://tryhackme.com/p/Piqui
-
+- TryHackMe: [tryhackme.com/p/Piqui](https://tryhackme.com/p/Piqui)
